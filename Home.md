@@ -1,4 +1,4 @@
-# Lab 1 - Well-Equipped
+# Lab 2 - Soldering and Reverse Engineering
 
 # By: Joe Dvorak
 # Summary
