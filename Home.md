@@ -20,6 +20,9 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 1. Vastar Full Set 60W 110V Soldering Iron Kit
 
 # Assembly Procedures
+Before assembling the line follower robot, begin by practicing soldering on old circuitry. Once you can solder without shorting the practice circuit, you may solder ten pins onto the power supply stick like the image below. 
+
+
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
