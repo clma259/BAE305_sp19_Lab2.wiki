@@ -1,4 +1,5 @@
-![](https://drive.google.com/drive/folders/0B-yncT8BBog6LWQ4blFOYVRTams)# Lab 2 - Soldering and Reverse Engineering
+![](https://drive.google.com/drive/folders/0B-yncT8BBog6LWQ4blFOYVRTams)
+# Lab 2 - Soldering and Reverse Engineering
 
 # By: Whitney Phelps, Cameron Magolan, and Katie Ricciardi
 
