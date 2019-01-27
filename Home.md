@@ -1,4 +1,3 @@
-![](https://drive.google.com/drive/folders/0B-yncT8BBog6LWQ4blFOYVRTams)
 # Lab 2 - Soldering and Reverse Engineering
 
 # By: Whitney Phelps, Cameron Magolan, and Katie Ricciardi
@@ -8,7 +7,17 @@ Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+1. Wheel - 65mm (Rubber Tire, Pair)	
+1. Shadow Chassis
+1. Hobby Gearmotor - 140 RPM (Pair)
+1. Breadboard - Mini Modular (Blue)	
+1. Breadboard - Self-Adhesive (White)	
+1. Breadboard Power Supply Stick - 5V/3.3V
+1. Motor Driver - Dual TB6612FNG (with Headers)	
+1. RedBot Sensor - Line Follower
+1. RedBoard - Programmed with Arduino
+1. Jumper Wire Pack 120pcs 40M/M 40M/F 40F/F	
+1. Vastar Full Set 60W 110V Soldering Iron Kit
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
