@@ -47,7 +47,10 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 12. Place the battery holder near the middle back of the chassis located over the rectangular cut out. (The batteries should run parallel with the front and back of the chassis). 
 13. Match the ridges in the battery clip to the batteries in the holder, and clip into the bottom chassis. 
 
-### 
+### Top Chassis
+14. Obtain four side struts and one nub caster. 
+15. The nub caster clips into the bottom chassis (rounded part facing the ground) behind the battery clip (closest to the edge of the chassis). 
+16. 
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
