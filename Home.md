@@ -3,8 +3,7 @@
 # By: Whitney Phelps, Cameron Magolan, and Katie Ricciardi
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+This lab was designed for us to get familiar with the technique of soldering, as well as assembling and connecting a robot, Arduino, and components. We started out by practicing soldering, a method used to permanently fix electric components together. Once we had a good understanding of how to perform this task, we applied it to the power supply stick and started to build our robot. By following the given instructions, we successfully assembled the motors and wheels, line follower, chassis, and batteries. Finally, we attached the Redboard, Arduino, and Breadboards to the top of the robot and connected all the wiring from the given chart. The robot was hooked up to code and successfully drove forward along a straight path.
 
 # Materials
 1. Wheel - 65mm (Rubber Tire, Pair)	
