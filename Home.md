@@ -23,12 +23,13 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 Before assembling the line follower robot, begin by practicing soldering on old circuitry. Once you can solder without shorting the practice circuit, you may solder ten pins onto the power supply stick like the image below. 
 ![](https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_5588.JPG)
 
+Begin Assembly of Robot:
+1. Grab the two front motor mounts, two rear motor mounts from the shadow chassis kit, and the two motors. 
+2. Insert the motors into the mounts being sure not to snag any wires. 
+3. Attach the two motors to the bottom chassis like shown below.
 
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
+
+
 
 
 # Test Equipment
