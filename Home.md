@@ -22,11 +22,11 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Assembly Procedures
 Before assembling the line follower robot, begin by practicing soldering on old circuitry making sure the iron is properly tinned. Once you can solder without shorting the practice circuit, you may solder ten pins onto the power supply stick like the image below. 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_5588.JPG" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_5588.JPG" align="center" height="300"  ></a>
 
 
 ### Begin Assembly of Robot (Wheels):
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4554.jpg" align="right" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4554.jpg" align="right" height="300"  ></a>
 1. Grab the two front motor mounts, two rear motor mounts from the shadow chassis kit, and the two motors. 
 2. Insert the motors into the mounts being sure not to snag any wires. 
 3. Attach the two motors to the bottom chassis like shown below. (Hint: the rounded part of the motor mounts must face inward.) 
