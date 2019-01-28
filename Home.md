@@ -34,7 +34,7 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 
 5. 
 
-![](https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_5590.JPG)
+(![](https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_5590.JPG)
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
