@@ -83,7 +83,7 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 * Arduino Coded Program
 
 # Test Procedures
-To test the the completed robot, connect the Arduino directly to  computer (in this instance, we used a MacBook computer) using a Micro USB cord. 
+To test the completed robot, connect the Arduino directly to  computer (in this instance, we used a MacBook computer) using a Micro USB cord. 
 
 # Test Results
 What are your results?
