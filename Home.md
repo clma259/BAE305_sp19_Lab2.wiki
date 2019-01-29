@@ -48,8 +48,10 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 
 ### Top Chassis
 14. Obtain four side struts and one nub caster. 
-15. The nub caster clips into the bottom chassis (rounded part facing the ground) behind the battery clip (closest to the edge of the chassis). 
-16. 
+15. The nub caster clips into the bottom chassis (rounded part facing the ground) in front of the battery clip (closest to the edge of the chassis). 
+16. Take the four side struts and clip them into the four "corners" (the shortest sides of the octagon) of the bottom chassis. 
+
+
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
