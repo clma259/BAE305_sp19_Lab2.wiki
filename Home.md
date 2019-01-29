@@ -38,7 +38,7 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 7. Secure the sensors by placing the mount plate on the line follower mount by sandwiching the sensors between the two. 
 8. Attach the jumper cables so that black goes to GND, red goes to VCC, and white goes to OUT.
 9. Clip the whole assembly to the bottom of the front chassis (The side with the largest hole closest to the edge - see image below). 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_5590.JPG" align="center" height="350"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55901.jpg" align="center" height="350"  ></a>
 
 ### Battery Pack
 10. Obtain the battery pack clip, battery holder, and 4 AA batteries. 
