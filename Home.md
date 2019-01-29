@@ -32,13 +32,14 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 4. Attach the wheels to each motor making sure the flat edges of the motor shaft align with the flat edges of the wheel. 
 
 ### Line Follower:
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55901.jpg" align="right" height="350"  ></a>
 
 5. Obtain the line follower mount, line follower mount plate, two line follower boards and two sets of 3x3 wire jumper cables. 
 6. Place the two line follower boards on the mount with the sensors facing away from the two long prongs. One line follower should be placed on each end with the middle location left empty. 
 7. Secure the sensors by placing the mount plate on the line follower mount by sandwiching the sensors between the two. 
 8. Attach the jumper cables so that black goes to GND, red goes to VCC, and white goes to OUT.
 9. Clip the whole assembly to the bottom of the front chassis (The side with the largest hole closest to the edge - see image below). 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55901.jpg" align="center" height="350"  ></a>
+
 
 ### Battery Pack
 10. Obtain the battery pack clip, battery holder, and 4 AA batteries. 
@@ -53,6 +54,15 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 15. The nub caster clips into the bottom chassis (rounded part facing the ground) in front of the battery clip (closest to the edge of the chassis). 
 16. Take the four side struts and clip them into the four "corners" (the shortest sides of the octagon) of the bottom chassis. 
 17. While aligning the top chassis so that the smaller rectangle is on the side with the line sensors, thread the cables through the oval holes. (The left line sensor wires and left motor wires thread through the left oval and vise versa for the right side - see image to the right). 
+18. Press down on the chassis to clip in all 8 contact points. 
+
+### Wiring
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55912.jpg" align="right" height="350"  ></a>
+
+19. Remove the paper backing on the white breadboard and stick it on the back right corner of the top chassis.
+20. Remove the paper backing on the smaller blue breadboard and stick it towards the middle front of the top chassis.
+21. Place the TB6612 h-bridge on the mini breadboard.
+22. Place the power supply stick that you soldered earlier on the white breadboard so that GND aligns with (-) and VCC aligns with (+). 
 
 
 
