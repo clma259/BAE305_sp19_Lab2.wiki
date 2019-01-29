@@ -78,10 +78,12 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* MacBook Computer 
+* Micro USB
+* Arduino Coded Program
 
 # Test Procedures
-How did you test the system to get your results
+To test the the completed robot, connect the Arduino directly to  computer (in this instance, we used a MacBook computer) using a Micro USB cord. 
 
 # Test Results
 What are your results?
