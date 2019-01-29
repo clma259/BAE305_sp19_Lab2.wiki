@@ -74,19 +74,16 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55931.jpg" align="center" height="400"  ></a>
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg" align="center" height="400"  ></a>
 
-
-
-
 # Test Equipment
 * MacBook Computer 
 * Micro USB
 * Arduino Coded Program
 
 # Test Procedures
-To test the completed robot, connect the Arduino directly to  computer (in this instance, we used a MacBook computer) using a Micro USB cord. 
-
+The goal of the test is to use a program through the Arduino to run and rotate the wheels of the robot to go forward, backward, and turn to the right or left. To test the completed robot, connect the Arduino directly to  computer (in this instance, we used a MacBook computer) using a Micro USB cord. Then, using the coded program, we can direct the wheels in any direction or make one wheel turn faster than the other to make the robot turn. Using the Redbot Sensor, our robot could also follow an indicated track. To test this function, a black piece of masking tape was set on the ground as a guide for the robot to follow. 
+ 
 # Test Results
-What are your results?
+Using the coded program, our robot ran accordingly. The wheels were able go forward or backward, and both wheels were able to run independently of each other at different speeds to turn. The Redbot Sensor also worked correctly, and our robot was able to follow the black masking tape on the ground. 
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
