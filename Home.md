@@ -56,13 +56,20 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 17. While aligning the top chassis so that the smaller rectangle is on the side with the line sensors, thread the cables through the oval holes. (The left line sensor wires and left motor wires thread through the left oval and vise versa for the right side - see image to the right). 
 18. Press down on the chassis to clip in all 8 contact points. 
 
+
+
 ### Wiring
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55912.jpg" align="right" height="350"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/pins1.PNG" align="right" height="250"  ></a>
 
 19. Remove the paper backing on the white breadboard and stick it on the back right corner of the top chassis.
 20. Remove the paper backing on the smaller blue breadboard and stick it towards the middle front of the top chassis.
 21. Place the TB6612 h-bridge on the mini breadboard.
 22. Place the power supply stick that you soldered earlier on the white breadboard so that GND aligns with (-) and VCC aligns with (+). 
+23. Place the arduino on the bottom left corner of the top chassis using tape.
+24. Wire everything using the guide on the right. Example on how to read it: Arduino pin 5 gets directly wired to the TB6612 h-bridge PWMA pin.
+25. Plug in the battery to the power supply. 
+26. Verify with the instructor or TA that the components are wired correctly. 
+27. The finished product resembles the picture below.
 
 
 
