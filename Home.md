@@ -71,8 +71,9 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 26. Verify with the instructor or TA that the components are wired correctly. 
 27. The finished product resembles the pictures below.
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg" align="center" height="350"  ></a>
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55931.jpg" align="right" height="350"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55931.jpg" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg" align="center" height="400"  ></a>
+
 
 
 
