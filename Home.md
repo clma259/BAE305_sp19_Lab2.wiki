@@ -69,9 +69,14 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 24. Wire everything using the guide on the right. Example on how to read it: Arduino pin 5 gets directly wired to the TB6612 h-bridge PWMA pin.
 25. Plug in the battery to the power supply. 
 26. Verify with the instructor or TA that the components are wired correctly. 
-27. The finished product resembles the picture below.
+27. The finished product resembles the pictures below.
 
-![](https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg)
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg" align="center" height="350"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55931.jpg" align="center" height="350"  ></a>
+
+
+
+
 
 
 # Test Equipment
