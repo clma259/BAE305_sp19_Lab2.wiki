@@ -70,7 +70,7 @@ Before assembling the line follower robot, begin by practicing soldering on old 
 25. Plug in the battery to the power supply. 
 26. Verify with the instructor or TA that the components are wired correctly. 
 27. The finished product resembles the picture below.
-
+![](https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg)
 
 
 # Test Equipment
